@@ -600,7 +600,7 @@ Get running music
 **GET /joke**  
 Get joke
 
-*Query parameters:    
+* Query parameters:    
  * String firstname
  * String lastname
 * Sample output
