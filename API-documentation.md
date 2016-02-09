@@ -69,7 +69,7 @@ Get all persons
 **POST /persons**  
 Create new person
 
-*Parameters:
+* Parameters:
  * Person person
 * Sample input
 
@@ -128,7 +128,7 @@ Get person by id
 **PUT /persons/{personId}**  
 Update person
 
-*Parameters:
+* Parameters:
  * Person person
  * int personId
 * Sample input
@@ -176,7 +176,7 @@ Get measure types
 **GET /persons/{personId}/{measureType}**
 Get measure history of single measure from person
 
-* Paramers
+* Parameters:
  * int personId
 * Sample output
 
@@ -198,7 +198,7 @@ Get measure history of single measure from person
 **POST /persons/{personId}/{measureType}**  
 Create new measure
 
-* Paramers:
+* Parameters:
  * Measure measure
  * int personId
  * String measureType
