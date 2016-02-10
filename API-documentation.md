@@ -161,7 +161,7 @@ Delete person
 
 ## Measures
 
-GET /measuretypes  
+**GET /measuretypes**  
 Get measure types
 
 * Sample output
